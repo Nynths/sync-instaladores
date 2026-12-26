@@ -27,6 +27,8 @@ Feito e testado no Windows 11 de 64 bits.
 
 **Aconselha com os seus números.** Ele percebe o que anda falhando e sugere um ajuste. Nada muda sem você aceitar.
 
+**Segura o foco.** Um clique começa a sessão, e um relógio pequeno fica por cima dos outros programas. Se você abrir uma distração, ele minimiza e pergunta se é hora de voltar. O tempo entra na meta sozinho.
+
 **Mostra para onde foi o tempo.** Se você ligar a medição, ele separa trabalho, estudo e distração por programa e por hora.
 
 <img src="imagens/tela-tempo.png" alt="Tempo de tela: 85% em trabalho e estudo, com a lista de programas e os horários de distração">
