@@ -50,6 +50,6 @@ Feito e testado no Windows 11 de 64 bits.
 
 ## Sobre este repositório
 
-Aqui ficam só os instaladores. O código é fechado, e este espaço não recebe alterações nem relatos de problema. Baixe apenas por aqui: uma versão publicada não pode ser trocada depois.
+Aqui ficam só os instaladores. O código é fechado, e este espaço não recebe alterações nem relatos de problema. Baixe o Sync apenas por aqui.
 
 <sub>© 2026 Nynths. Todos os direitos reservados. Uso pessoal permitido; redistribuição, não.</sub>
